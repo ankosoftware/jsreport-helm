@@ -78,7 +78,7 @@ The following table lists the configurable parameters of the JSReport chart and 
 | `replicaCount`                               | int    | `1`                                                                                            | Number of JSReport replicas                      |
 | `image.repository`                           | string | `"jsreport/jsreport"`                                                                          | JSReport image repository                        |
 | `image.pullPolicy`                           | string | `"IfNotPresent"`                                                                               | Image pull policy                                |
-| `image.tag`                                  | string | `"4.15.0-full"`                                                                                 | JSReport image tag                               |
+| `image.tag`                                  | string | `"4.16.0-full"`                                                                                 | JSReport image tag                               |
 | `auth.adminUsername`                         | string | `"admin"`                                                                                      | Admin username                                   |
 | `auth.adminPassword`                         | string | `""`                                                                                           | Admin password (required unless `auth.existingSecret` is set) |
 | `auth.cookieSecret`                          | string | `""`                                                                                           | Session cookie secret (required unless `auth.existingSecret` is set) |

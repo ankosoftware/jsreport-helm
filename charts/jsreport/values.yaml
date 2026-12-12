@@ -8,7 +8,7 @@ image:
   repository: jsreport/jsreport
   pullPolicy: IfNotPresent
   # Overrides the image tag whose default is the chart appVersion.
-  tag: "4.15.0-full"
+  tag: "4.16.0-full"
 
 # JSReport authentication. The admin password and cookie secret are stored in a Secret.
 # Either set adminPassword and cookieSecret, or point existingSecret at a Secret that
